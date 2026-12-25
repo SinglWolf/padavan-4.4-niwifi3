@@ -5,7 +5,7 @@
 
 / {
 	compatible = "mediatek,mt7621-soc";
-	model = "NEWIFI3";
+	model = "NEWIFI-D2";
 	
 	chosen {
 		bootargs = "console=ttyS0,115200";
@@ -14,7 +14,7 @@
 	leds {
 		compatible = "gpio-leds";
 
-		sys_purple {
+		sys_amber {
 			label = "power_2";
 			gpios = <&gpio0 6 GPIO_ACTIVE_LOW>;
 		};
@@ -24,7 +24,7 @@
 			gpios = <&gpio0 15 GPIO_ACTIVE_LOW>;
 		};
 
-		wan_purple {
+		wan_amber {
 			label = "wan_2";
 			gpios = <&gpio0 4 GPIO_ACTIVE_LOW>;
 		};
