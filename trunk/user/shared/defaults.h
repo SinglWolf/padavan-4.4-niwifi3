@@ -30,13 +30,13 @@
 #define SYS_USER_NOBODY		"nobody"
 #define SYS_GROUP_NOGROUP	"nogroup"
 
-#define DEF_LAN_ADDR		"192.168.168.254"
-#define DEF_LAN_DHCP_BEG	"192.168.168.2"
-#define DEF_LAN_DHCP_END	"192.168.168.222"
+#define DEF_LAN_ADDR		"192.168.1.1"
+#define DEF_LAN_DHCP_BEG	"192.168.1.22"
+#define DEF_LAN_DHCP_END	"192.168.1.222"
 #define DEF_LAN_MASK		"255.255.255.0"
 
-#define DEF_WLAN_2G_CC		"CN"
-#define DEF_WLAN_5G_CC		"CN"
+#define DEF_WLAN_2G_CC		"RU"
+#define DEF_WLAN_5G_CC		"RU"
 #define DEF_WLAN_2G_SSID	BOARD_PID "_2G_%s"
 #define DEF_WLAN_5G_SSID	BOARD_PID "_5G_%s"
 #define DEF_WLAN_2G_GSSID	"GUEST"
@@ -48,9 +48,9 @@
 
 #define DEF_ROOT_PASSWORD	"admin"
 #define DEF_SMB_WORKGROUP	"WORKGROUP"
-#define DEF_TIMEZONE		"CST-8"
-#define DEF_NTP_SERVER0		"pool.ntp.org"
-#define DEF_NTP_SERVER1		"cn.pool.ntp.org"
+#define DEF_TIMEZONE		"UTC-5"
+#define DEF_NTP_SERVER0		"ntp1.vniiftri.ru"
+#define DEF_NTP_SERVER1		"0.ru.pool.ntp.org"
 #ifdef SUPPORT_OPENSSL_EC
 #define DEF_HTTPS_CIPH_LIST	"ECDH+CHACHA20:ECDH+AESGCM:DH+AESGCM:DH+AES256:DH+AES:DH+3DES:RSA+AES:RSA+3DES:!ADH:!MD5:!DSS"
 #else

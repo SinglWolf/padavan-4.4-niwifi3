@@ -385,7 +385,7 @@ ulimit -t 1
 status_code=\$(nvram get di_status_code)
 user_agent=\$(nvram get di_user_agent)
 timeout=\$(nvram get di_timeout)
-domain=\$(nvram get di_domain_cn)
+domain=\$(nvram get di_domain_local)
 
 curl "\$domain" -L -I -k -s --connect-timeout \$timeout --max-time \$timeout --speed-time \$timeout \\
 --speed-limit 1 -A "\$user_agent" | grep -q -s -i "\$status_code" || exit 1
@@ -405,7 +405,7 @@ ulimit -t 1
 status_code=\$(nvram get di_status_code)
 user_agent=\$(nvram get di_user_agent)
 timeout=\$(nvram get di_timeout)
-domain=\$(nvram get di_domain_gb)
+domain=\$(nvram get di_domain_global)
 
 curl "\$domain" -L -I -k -s --connect-timeout \$timeout --max-time \$timeout --speed-time \$timeout \\
 --speed-limit 1 -A "\$user_agent" | grep -q -s -i "\$status_code" || exit 1
@@ -425,7 +425,7 @@ ulimit -t 1
 page_feature=\$(nvram get di_page_feature)
 user_agent=\$(nvram get di_user_agent)
 timeout=\$(nvram get di_timeout)
-domain=\$(nvram get di_domain_cn)
+domain=\$(nvram get di_domain_local)
 
 curl "\$domain" -L -k -s --connect-timeout \$timeout --max-time \$timeout --speed-time \$timeout \\
 --speed-limit 1 -A "\$user_agent" | grep -q -s -i "\$page_feature" || exit 1
@@ -445,7 +445,7 @@ ulimit -t 1
 page_feature=\$(nvram get di_page_feature)
 user_agent=\$(nvram get di_user_agent)
 timeout=\$(nvram get di_timeout)
-domain=\$(nvram get di_domain_gb)
+domain=\$(nvram get di_domain_global)
 
 curl "\$domain" -L -k -s --connect-timeout \$timeout --max-time \$timeout --speed-time \$timeout \\
 --speed-limit 1 -A "\$user_agent" | grep -q -s -i "\$page_feature" || exit 1

@@ -44,9 +44,9 @@ function applyRule(){
 }
 
 function validForm(){
-	if(document.form.di_domain_cn.value == "")
+	if(document.form.di_domain_local.value == "")
 		return false;
-	if(document.form.di_domain_gb.value == "")
+	if(document.form.di_domain_global.value == "")
 		return false;
 	if(document.form.di_user_agent.value == "")
 		return false;
@@ -164,13 +164,13 @@ function done_validating(action){
                                         <tr>
                                             <th width="50%"><#InetCheckHostDomain#>&nbsp;(<#InternetNation#>):</th>
                                             <td>
-                                                <input type="text" maxlength="43" class="input" size="15" name="di_domain_cn" style="width: 314px" placeholder="https://www.taobao.com/" value="<% nvram_get_x("","di_domain_cn"); %>"/>
+                                                <input type="text" maxlength="43" class="input" size="15" name="di_domain_local" style="width: 314px" placeholder="https://www.taobao.com/" value="<% nvram_get_x("","di_domain_local"); %>"/>
                                             </td>
                                         </tr>
                                         <tr>
                                             <th><#InetCheckHostDomain#>&nbsp;(<#InternetGlobal#>):</th>
                                             <td>
-                                                <input type="text" maxlength="43" class="input" size="15" name="di_domain_gb" style="width: 314px" placeholder="https://www.google.com/" value="<% nvram_get_x("","di_domain_gb"); %>"/>
+                                                <input type="text" maxlength="43" class="input" size="15" name="di_domain_global" style="width: 314px" placeholder="https://www.google.com/" value="<% nvram_get_x("","di_domain_global"); %>"/>
                                             </td>
                                         </tr>
                                     </table>
