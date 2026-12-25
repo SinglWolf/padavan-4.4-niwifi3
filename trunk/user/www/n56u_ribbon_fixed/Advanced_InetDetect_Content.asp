@@ -57,7 +57,7 @@ function validForm(){
 	if(!validate_range(document.form.di_timeout, 1, 8))
 		return false;
 
-	if (document.form.di_poll_mode.value == "0"){
+	if (document.form.di_poll_mode.value == "1"){
 		var v = document.form.di_timeout.value * 3;
 		if(!validate_range(document.form.di_time_done, 60, 600))
 			return false;
@@ -78,7 +78,7 @@ function validForm(){
 }
 
 function poll_mode_changed(){
-	var v = (document.form.di_poll_mode.value == "0") ? 1 : 0;
+	var v = (document.form.di_poll_mode.value == "1") ? 1 : 0;
 	if (v)
 		lost_action_changed();
 	showhide_div('tbl_di_events', v);
@@ -162,13 +162,13 @@ function done_validating(action){
                                             <th colspan="2" style="background-color: #E3E3E3;"><#InetCheckHosts#></th>
                                         </tr>
                                         <tr>
-                                            <th width="50%"><#InetCheckHostDomain#>&nbsp;(<#InternetNation#>):</th>
+                                            <th width="50%"><#InetCheckHostDomain#>&nbsp;(<#InetCheckNation#>):</th>
                                             <td>
                                                 <input type="text" maxlength="43" class="input" size="15" name="di_domain_local" style="width: 314px" placeholder="https://www.taobao.com/" value="<% nvram_get_x("","di_domain_local"); %>"/>
                                             </td>
                                         </tr>
                                         <tr>
-                                            <th><#InetCheckHostDomain#>&nbsp;(<#InternetGlobal#>):</th>
+                                            <th><#InetCheckHostDomain#>&nbsp;(<#InetCheckGlobal#>):</th>
                                             <td>
                                                 <input type="text" maxlength="43" class="input" size="15" name="di_domain_global" style="width: 314px" placeholder="https://www.google.com/" value="<% nvram_get_x("","di_domain_global"); %>"/>
                                             </td>

@@ -447,8 +447,8 @@ Console_warn=警告！只能运行可以立即返回结果的命令，使用 top
 Scripts_desc=当特定事件发生时执行自定义脚本。
 InetCheck_desc=网络监测用于监控路由器的互联网接入状态。
 InetCheckMode=监测模式
-InetCheckModeItem0=持续监测
-InetCheckModeItem1=打开 WebUI 时
+InetCheckModeItem0=打开 WebUI 时
+InetCheckModeItem1=持续监测
 InetCheckHosts=监测主机列表
 InetCheckHostDomain=主机域名
 InetCheckUserAgent=(用户代理字串)
@@ -467,6 +467,8 @@ InetCheckLostItem2=重连WAN
 InetCheckLostItem3=切换有线网络 <=> USB网卡
 InetCheckNotifyItem0=已断开/已连接
 InetCheckNotifyItem1=已断开/已连接国内/已连接海外
+InetCheckNation=国内
+InetCheckGlobal=海外
 Tweaks_desc=自定义按钮功能和 LED 设置。
 TweaksWPSAction=WPS 按钮功能设置
 TweaksFN1Action=FN1 按钮功能设置
@@ -1901,6 +1903,3 @@ samba_rmembuf=接收缓存:
 Help_of_SO_RCVBUF=「SO_RCVBUF」接收缓冲区的大小，默认值是 [65535]，同时这也是最大值。此值为 [0] 时则禁用此项，由内核调整。
 samba_wmembuf=发送缓存:
 Help_of_SO_SNDBUF=「SO_SNDBUF」发送缓冲区的大小，默认值是 [65535]，同时这也是最大值。此值为 [0] 时则禁用此项，由内核调整。
-InternetNation=国内
-InternetGlobal=海外
-

@@ -106,7 +106,7 @@ di_run_detect(unsigned long period_set)
 	if (di_run_script() != link_internet)
 		link_internet = nvram_get_int("link_internet");
 
-	if (di_poll_mode == 0) {
+	if (di_poll_mode == 1) {
 		long notify_stateduration;
 		long notify_delaytimestart;
 		int  notify_delaytimeuse;
@@ -178,8 +178,7 @@ di_run_detect(unsigned long period_set)
 			period_next = di_timeout_max;
 		}
 	}
-
-	if (di_poll_mode == 1)
+	else
 		link_previous = link_internet;
 
 	if (period_set >= 1)
